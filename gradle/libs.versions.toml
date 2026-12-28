@@ -16,7 +16,7 @@ security-crypto = "1.1.0"
 okhttp = "5.5.1"
 junit4 = "4.13.2"
 # org.json ships inside Android; JVM unit tests need the real library instead of the stubbed one.
-org-json = "20260814"
+org-json = "20261213"
 
 [libraries]
 androidx-core-ktx = { group = "androidx.core", name = "core-ktx", version.ref = "core-ktx" }
